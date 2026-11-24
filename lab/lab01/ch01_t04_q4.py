@@ -5,7 +5,7 @@ def check_prime_num(n: int) -> bool:
                 print(n, "is not a prime number.")
 
 def main():
-        n = input("Enter an integer greater than 1: ")
+                n = input("Enter an integer greater than 1: ")
 
 
 
