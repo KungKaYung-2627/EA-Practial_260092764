@@ -1,6 +1,6 @@
 def main():
     length = float(input("Enter the length: "))
-    length = float(input("Enter the length: "))
+    width = float(input("Enter the length: "))
 
 
 
