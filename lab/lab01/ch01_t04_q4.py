@@ -1,4 +1,5 @@
 def check_prime_num(n: int) -> bool:
+        
         n = input("Enter an integer greater than 1: ")
 
 def main():
