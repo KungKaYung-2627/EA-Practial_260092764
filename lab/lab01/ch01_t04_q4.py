@@ -1,7 +1,5 @@
 def check_prime_num(n: int) -> bool:
-    # Replace pass with your Python code.
-    pass
-
+    if 
 
 def main():
     # Replace pass with your Python code.
