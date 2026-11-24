@@ -1,5 +1,6 @@
 def main():
     num = int(input("Type an integer: "))
+
     
     
 
