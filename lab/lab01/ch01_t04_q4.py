@@ -7,8 +7,7 @@ def check_prime_num(n: int) -> bool:
 
 def main():
       try:
-           
-      n = input("Enter an integer greater than 1: ")
+           n = input("Enter an integer greater than 1: ")
 
 
 
