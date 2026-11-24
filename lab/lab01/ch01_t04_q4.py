@@ -3,8 +3,7 @@ def check_prime_num(n: int) -> bool:
         print("Enter an integer greater than 1: ")
 
 def main():
-    # Replace pass with your Python code.
-    pass
+    print("Enter an integer greater than 1: ")
 
 
 if __name__ == "__main__":
