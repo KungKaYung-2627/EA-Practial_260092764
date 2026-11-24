@@ -2,7 +2,7 @@ def main():
 
     num = int(input("Type an integer: "))
 
-    if num %s 2 == 0 and num % 9 == 0:
+    if num S% 2 == 0 and num % 9 == 0:
         print(num, " is divisibe by both 2 or9")
     else:
         print(num, " is not divisibe by both 2 or9")
