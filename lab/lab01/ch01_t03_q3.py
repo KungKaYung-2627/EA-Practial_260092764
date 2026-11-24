@@ -1,7 +1,7 @@
 def get_number_sequence(n: int) -> str:
     result = ""
     for i in range(1, n + 1):
-        result = 1 + str(i)
+        result = str(i) - 1
         return result
 
 
