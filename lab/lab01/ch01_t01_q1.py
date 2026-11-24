@@ -4,9 +4,8 @@ def main():
 
     if num % 2 == 0 and num % 9 == 0:
             print(" is divisibe by both 2 or9")
-
             else:
-            print(" is not divisibe by both 2 or9")
+                print(" is not divisibe by both 2 or9")
 
     
 
