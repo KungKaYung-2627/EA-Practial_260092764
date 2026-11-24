@@ -1,5 +1,5 @@
 def main():
-    length = float(input()
+    length = float(input())
 
 
 if __name__ == "__main__":
