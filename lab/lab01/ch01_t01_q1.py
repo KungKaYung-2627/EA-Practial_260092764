@@ -4,6 +4,7 @@ def main():
     try:
         if num % 2 == 0 and num % 9 == 0:
             print(num " is divisibe by both 2 or9")
+        else:
 
     
 
