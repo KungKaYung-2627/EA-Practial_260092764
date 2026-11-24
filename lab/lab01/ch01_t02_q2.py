@@ -1,5 +1,5 @@
 def main():
-    
+    length = input()
 
 
 if __name__ == "__main__":
