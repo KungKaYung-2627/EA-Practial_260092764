@@ -3,7 +3,7 @@ def main():
     width = float(input("Enter the width: "))
     height = float(input("Enter the height: "))
 
-    volume = 1 % 3 * length *
+    volume = 0.33 * length *
 
 
 
