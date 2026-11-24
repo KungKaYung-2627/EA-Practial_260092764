@@ -3,7 +3,7 @@ def main():
     width = float(input("Enter the width: "))
     height = float(input("Enter the height: "))
 
-    volume = 0.33 * length * width * height
+    volume = length * width * height * 1/3
     print("The volume of a Pyramid is " + str(volume))
 
 
