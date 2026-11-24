@@ -1,5 +1,6 @@
 def main():
     num = int(input("Type an integer: "))
+    
 
     try:
         if num % 2 == 0 and num % 9 == 0:
