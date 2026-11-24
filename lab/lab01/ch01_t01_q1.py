@@ -3,7 +3,7 @@ def main():
 
     try:
         if num % 2 == 0 and num % 9 == 0:
-            print(num "")
+            print(num " ")
 
     
 
