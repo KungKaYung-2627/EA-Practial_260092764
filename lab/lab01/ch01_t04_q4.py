@@ -1,6 +1,6 @@
 def check_prime_num(n: int) -> bool:
     if n >= 1 and n % 2 != 0:
-        print("Enter an integer greater than 1: ")
+        print(n, "is a prime number.")
 
 def main():
     print("Enter an integer greater than 1: ")
