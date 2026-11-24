@@ -1,6 +1,7 @@
 def get_number_sequence(n: int) -> str:
+    result = ""
     for i in range(1, n + 1):
-        
+
 
 def main():
     # Replace pass with your Python code.
