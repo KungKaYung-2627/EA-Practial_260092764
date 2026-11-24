@@ -6,7 +6,7 @@ def main():
 
     if n >= 1 and n % 2 != 0:
             print(n, "is a prime number.")
-        else:
+    else:
             print(n, "is not a prime number.")
 
 
