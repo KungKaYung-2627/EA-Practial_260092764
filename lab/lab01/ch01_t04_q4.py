@@ -7,6 +7,8 @@ def check_prime_num(n: int) -> bool:
 def main():
     print("Enter an integer greater than 1: ")
 
+    
+
 
 if __name__ == "__main__":
     # execute only if run as a script
