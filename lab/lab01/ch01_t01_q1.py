@@ -1,6 +1,7 @@
 def main():
     num = int(input("Type an integer: "))
     
+    
 
 
 if __name__ == "__main__":
